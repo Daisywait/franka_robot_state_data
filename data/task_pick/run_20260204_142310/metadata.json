@@ -1,0 +1,52 @@
+{
+  "task_id": "pick",
+  "run_id": "20260204_142310",
+  "operator": "alice",
+  "notes": "",
+  "script_start_unix": 1770186191.6916943,
+  "script_start_local": "2026-02-04T14:23:11",
+  "topics": [
+    "/franka_robot_state_broadcaster/robot_state",
+    "/joint_states",
+    "/franka_robot_state_broadcaster/current_pose",
+    "/franka_robot_state_broadcaster/external_wrench_in_base_frame",
+    "/franka_robot_state_broadcaster/external_joint_torques",
+    "/tf",
+    "/tf_static"
+  ],
+  "bag_storage": "mcap",
+  "duration_requested_sec": 30.0,
+  "missing_topics": [],
+  "topic_check_failed": false,
+  "paths": {
+    "root_dir": "/home/asus/franka_robot_state/data",
+    "session_dir": "/home/asus/franka_robot_state/data/task_pick/run_20260204_142310",
+    "bag_dir": "/home/asus/franka_robot_state/data/task_pick/run_20260204_142310/bag",
+    "rosbag_log": "/home/asus/franka_robot_state/data/task_pick/run_20260204_142310/rosbag.log"
+  },
+  "frames": {
+    "base_frame": "fr3_link0",
+    "ee_frame": "robotiq_85_base_link"
+  },
+  "tactile": {
+    "wrench_topic": "/franka_robot_state_broadcaster/external_wrench_in_base_frame",
+    "joint_torque_topic": "/franka_robot_state_broadcaster/external_joint_torques",
+    "wrench_frame_expected": "fr3_link0"
+  },
+  "tf_hint": {
+    "left_tip": "robotiq_85_left_finger_tip_link",
+    "right_tip": "robotiq_85_right_finger_tip_link"
+  },
+  "record_start_unix": 1770186192.6924202,
+  "record_start_local": "2026-02-04T14:23:12",
+  "record_end_unix": 1770186222.9565089,
+  "record_end_local": "2026-02-04T14:23:42",
+  "record_duration_sec": 30.26408863067627,
+  "exit_code": 0,
+  "recording_status": "duration_elapsed",
+  "exports": {
+    "csv_dir": "/home/asus/franka_robot_state/data/task_pick/run_20260204_142310/csv",
+    "csv_expand_arrays": true,
+    "csv_status": "completed"
+  }
+}
